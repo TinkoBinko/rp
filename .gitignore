@@ -1,3 +1,4 @@
+*.zip
 *.aux
 *.pdf
 *.dvi
@@ -5,3 +6,5 @@
 *.fls
 *.log
 *.out
+
+!PerrinPlot2.pdf
